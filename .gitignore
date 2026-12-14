@@ -1,0 +1,11 @@
+.env
+session.json
+*.csv
+*.tmp
+analytics_report.html
+scratch/*
+!scratch/.gitkeep
+clients/*
+!clients/jane_doe_resume.docx
+__pycache__/
+venv/
